@@ -1,0 +1,14 @@
+user_id,item_id,rating
+1,Aspirin,5
+1,Vitamin C,4
+1,Bandages,3
+2,Aspirin,4
+2,Cough Syrup,5
+3,Vitamin C,4
+3,Bandages,2
+3,Antacid,3
+4,Aspirin,5
+4,Vitamin C,3
+4,Antacid,4
+5,Bandages,1
+5,Antacid,2
